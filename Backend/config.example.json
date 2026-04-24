@@ -1,0 +1,77 @@
+{
+    "app": {
+        "port": 3000
+    },
+    "logging": {
+        "message": {
+            "log_directory": "./logs",
+            "log_file_prefix": "message_",
+            "log_file_postfix": "",
+            "log_to_file": true,
+            "log_to_console": true,
+            "log_to_database": true
+        },
+        "request": {
+            "log_directory": "./logs",
+            "log_file_prefix": "requests_",
+            "log_file_postfix": "",
+            "log_to_file": true,
+            "log_to_console": true,
+            "log_to_database": true
+        },
+        "fastify": true,
+        "sequelize": {
+            "benchmark": true,
+            "log_directory": "./logs",
+            "log_file_prefix": "queries_",
+            "log_file_postfix": "",
+            "log_to_file": true,
+            "log_to_console": true
+        }
+    },
+    "database": {
+        "enabled": false,
+        "sync": {
+            "force": false,
+            "alter": false
+        },
+        "seed": {
+            "force_users_sync": false
+        },
+        "connection": {
+            "username": "",
+            "password": "",
+            "database": "",
+            "schemas": {
+                "parent": "public",
+                "project": ""
+            },
+            "host": "127.0.0.1",
+            "port": 5432,
+            "dialect": "postgres"
+        }
+    },
+    "auth": {
+        "jwt_secret": "",
+        "access_token_ttl": "8h",
+        "providers": {
+            "mock_user_db": true,
+            "azure_ad": false
+        },
+        "azure_ad": {
+            "tenant_id": "",
+            "client_id": "",
+            "client_secret": "",
+            "audience": ""
+        }
+    },
+    "integrations": {
+        "sa_approval_flow_url": "",
+        "notify_flow_url": "",
+        "approval_test_assigned_to": "",
+        "app_form_base_url": "",
+        "approval_callback_secret": "",
+        "approval_callback_skip_role_validation": false,
+        "approval_callback_skip_status_validation": false
+    }
+}

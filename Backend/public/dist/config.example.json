@@ -1,0 +1,12 @@
+{
+  "api": {
+    "base_url": ""
+  },
+  "auth": {
+    "azure_ad": {
+      "enabled": false,
+      "tenant_id": "",
+      "client_id": ""
+    }
+  }
+}

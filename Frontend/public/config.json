@@ -1,0 +1,12 @@
+{
+  "api": {
+    "base_url": "https://appdeploychecklist.oteatquick.work"
+  },
+  "auth": {
+    "azure_ad": {
+      "enabled": true,
+      "tenant_id": "fcf2295a-e44c-440e-8d6e-1b0b64d050af",
+      "client_id": "dcd1469f-5600-4dd4-9768-a68b03fecd38"
+    }
+  }
+}
